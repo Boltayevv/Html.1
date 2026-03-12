@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input id="inp" type="text" oninput="ishla()">
+    <button onclick="bajar()">OK</button>
+    <h1 id="hh"></h1>
+    <script>
+        function ishla() {
+            let input = document.getElementById('inp')
+            if (input.value.length < 8) {
+                input.style.border = "5px solid red"
+            }
+            else {
+                input.style.border = "5px solid green"
+            }
+        }
+
+        function bajar() {
+            let natija = document.getElementById('inp').value
+
+            let daftar = "" // "" o'rniga 0 raqami yozlsa, matematik amal sifatida sonlarni qo'shib, yig'indisini hisoblaydi
+            for (i = 1; i <= natija; i++) {
+                daftar = daftar + i + " "
+            }
+            document.getElementById('hh').innerHTML = daftar
+        }
+    </script>
+</body>
+
+</html>
